@@ -234,3 +234,9 @@ console.log("end");
 3. 그 값을 누적시키기 위해 `acc`를 리턴해준다.
 4. 다음 인덱스 1에 있는 함수인 `andJenny("hello world");`가 실행된다
 5. `acc`안에는 `"hello world and Jenny"` 가 담긴다. `cbLisit`에는 그 다음 값이 들어있지 않기에 마지막 `acc`를 리턴하고 끝난다.
+
+
+---
+참고:
+https://www.youtube.com/watch?v=CA5EDD4Hjz4&t=7s
+https://www.youtube.com/watch?v=iNH4UQxZexs&list=PLuBMRNcyzsWxcnDdAmJWyWYXuExyP9aS1&index=5
